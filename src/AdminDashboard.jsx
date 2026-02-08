@@ -71,8 +71,8 @@ const AdminDashboard = () => {
 
     if (response.ok) {
       console.log('Admin logged out');
-      navigate('/admin', { replace: true }); // 👈 SAME AS USER
-      window.location.reload();
+      navigate('/admin', { replace: true }); //  SAME AS USER
+      // window.location.reload();
     }
   } catch (error) {
     console.error('Error during logout:', error);
